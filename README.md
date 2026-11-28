@@ -1,5 +1,6 @@
 # Scenix — test build
-n<img src="logo.png" width="96" alt="Scenix">
+
+<img src="logo.png" width="96" alt="Scenix">
 
 A screenplay app built around one idea: write one scene at a time. Each scene is a card. Write freely in English, Tinglish or both, and Scenix turns it into proper screenplay format.
 
