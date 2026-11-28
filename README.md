@@ -23,7 +23,7 @@ Android may warn that the app is from an unknown developer. That's expected for 
 - Write a scene in free style, e.g. `raju intlo kurchunnadu. emaindi ra ani sita adigindi`, then tap **Format**.
 - Swipe between cards; swipe down for the list; swipe up on a card for Duplicate / Delete.
 - Screenplay mode, Page view, Export PDF.
-- Profile → Sync: sign in with your email to keep your screenplays in step between phone and desktop.
+- Profile → Sync: sign in with your email and a password to keep your screenplays in step between phone and desktop.
 
 ## Feedback
 
