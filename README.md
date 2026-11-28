@@ -1,14 +1,15 @@
-# Scene Cards — test build
+# Scenix — test build
+n<img src="logo.png" width="96" alt="Scenix">
 
-A screenplay app built around one idea: write one scene at a time. Each scene is a card. Write freely in English, Tinglish or both, and Scene Cards turns it into proper screenplay format.
+A screenplay app built around one idea: write one scene at a time. Each scene is a card. Write freely in English, Tinglish or both, and Scenix turns it into proper screenplay format.
 
 ## Download (Android)
 
-**[Download SceneCards.apk](../../raw/main/SceneCards.apk)** (about 17 MB, Android 12 or newer)
+**[Download Scenix.apk](../../raw/main/Scenix.apk)** (about 19 MB, Android 12 or newer)
 
 1. Open the link on your Android phone and download the file.
 2. Open it. If Android asks, allow installing apps from your browser or Files app ("Install unknown apps").
-3. Open **Scene Cards**.
+3. Open **Scenix**.
 
 Android may warn that the app is from an unknown developer. That's expected for a test build that isn't on the Play Store yet.
 
